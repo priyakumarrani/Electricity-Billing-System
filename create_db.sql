@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS electricitydb;
+
+USE electricitydb;
+
+CREATE TABLE IF NOT EXISTS bills (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    customer_name VARCHAR(200) NOT NULL,
+    address VARCHAR(500) NOT NULL,
+    units DOUBLE NOT NULL,
+    total_amount DOUBLE NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
